@@ -1,2 +1,4 @@
 .env
 gateway/api_keys.conf
+gateway/partner_*.conf
+gateway/*.bak
