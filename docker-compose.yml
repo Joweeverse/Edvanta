@@ -25,6 +25,7 @@ services:
       - ./gateway/api_keys.conf:/etc/nginx/api_keys.conf:ro
       - ./gateway/partner_history.conf:/etc/nginx/partner_history.conf:ro
       - ./gateway/partner_lingo.conf:/etc/nginx/partner_lingo.conf:ro
+      - ./gateway/docs:/usr/share/nginx/docs:ro
     depends_on:
       - core-service
 
