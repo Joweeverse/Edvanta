@@ -1,5 +1,5 @@
 # Image PocketBase untuk amd64 (VM/laptop) & arm64 (STB)
-FROM alpine:3.22
+FROM alpine:3.21
 ARG PB_VERSION=0.40.5
 # TARGETARCH otomatis diisi Docker: amd64 atau arm64
 ARG TARGETARCH
